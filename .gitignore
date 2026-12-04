@@ -1,0 +1,19 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+.vite-temp/
+
+# Local environment & secret files
+.env
+.env.local
+.env.*.local
+*.pem
+*serviceAccount*.json
+*firebase-adminsdk*.json
+
+# Vercel & editor artifacts
+.vercel/
+*.log
+.DS_Store
+Thumbs.db
